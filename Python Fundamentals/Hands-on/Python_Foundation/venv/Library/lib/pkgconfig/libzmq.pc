@@ -1,0 +1,12 @@
+prefix=c:/Users/Abhinav/Desktop/Python_Foundation/venv/Library
+exec_prefix=c:/Users/Abhinav/Desktop/Python_Foundation/venv/Library
+libdir=c:/Users/Abhinav/Desktop/Python_Foundation/venv/Library/lib
+includedir=c:/Users/Abhinav/Desktop/Python_Foundation/venv/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: 
+Requires.private: 
+Cflags: -I${includedir} 

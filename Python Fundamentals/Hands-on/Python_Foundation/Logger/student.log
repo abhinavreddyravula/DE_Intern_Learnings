@@ -1,0 +1,6 @@
+2026-01-18 18:28:29,408 - StudentApp - INFO - Student added: 1, Abhinav, 85
+2026-01-18 18:28:29,409 - StudentApp - INFO - Student added: 2, Rahul, 78
+2026-01-18 18:28:29,409 - StudentApp - WARNING - Student ID 1 already exists
+2026-01-18 18:28:29,409 - StudentApp - ERROR - Student ID 3 not found
+2026-01-18 18:28:29,410 - StudentApp - INFO - Marks updated for ID 2: 82
+2026-01-18 18:28:29,410 - StudentApp - INFO - Displaying all students

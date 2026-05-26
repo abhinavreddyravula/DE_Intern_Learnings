@@ -1,0 +1,92 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9fbfd;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: #93c5fd;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #60a5fa;
+}
+
+/* Counter */
+.counter {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #e0f2fe;
+}
+
+/* Action Buttons */
+.approve {
+    background-color: #bbf7d0;
+}
+
+.reject {
+    background-color: #fecaca;
+}
+
+.approve:hover {
+    background-color: #86efac;
+}
+
+.reject:hover {
+    background-color: #fca5a5;
+}
