@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.abhinav.service.TodoServiceTest" time="0.685" tests="7" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Abhinav\Desktop\MavenProjects\todo-app\target\test-classes;C:\Users\Abhinav\Desktop\MavenProjects\todo-app\target\classes;C:\Users\Abhinav\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Abhinav\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Abhinav\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\Abhinav\.m2\repository\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;C:\Users\Abhinav\.m2\repository\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;C:\Users\Abhinav\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="mvnd.terminalWidth" value="118"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\Abhinav\AppData\Local\Temp\surefire11353800112312723420\surefirebooter-20260528224158897_43.jar C:\Users\Abhinav\AppData\Local\Temp\surefire11353800112312723420 2026-05-28T22-08-08_636-jvmRun1 surefire-20260528224158897_41tmp surefire_7-20260528224158897_42tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Abhinav\Desktop\MavenProjects\todo-app\target\test-classes;C:\Users\Abhinav\Desktop\MavenProjects\todo-app\target\classes;C:\Users\Abhinav\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Abhinav\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Abhinav\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\Abhinav\.m2\repository\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;C:\Users\Abhinav\.m2\repository\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;C:\Users\Abhinav\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Abhinav"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Abhinav\Desktop\MavenProjects\todo-app"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Abhinav\AppData\Local\Temp\surefire11353800112312723420\surefirebooter-20260528224158897_43.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.11+10-LTS"/>
+    <property name="user.name" value="Abhinav"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.11+10"/>
+    <property name="localRepository" value="C:\Users\Abhinav\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Abhinav\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.11"/>
+    <property name="user.dir" value="C:\Users\Abhinav\Desktop\MavenProjects\todo-app"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="maven.multiModuleProjectDirectory" value="C:\Users\Abhinav\Desktop\MavenProjects\todo-app"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\Abhinav\miniconda3;C:\Users\Abhinav\miniconda3\Library\mingw-w64\bin;C:\Users\Abhinav\miniconda3\Library\usr\bin;C:\Users\Abhinav\miniconda3\Library\bin;C:\Users\Abhinav\miniconda3\Scripts;C:\Users\Abhinav\miniconda3\bin;C:\Users\Abhinav\miniconda3\condabin;C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.482.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0;C:\windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Java\jdk-18.0.2.1\bin;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\HP\HP One Agent;C:\ProgramData\chocolatey\bin;C:\Program Files (x86)\Java\jre1.8.0_431\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Python312;C:\Python312\Scripts;C:\Program Files\PostgreSQL\18;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Amazon\AWSCLIV2;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Program Files\Cloudflare\Cloudflare WARP;C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-8.0.482.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0;C:\windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Java\jdk-18.0.2.1\bin;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\HP\HP One Agent;C:\ProgramData\chocolatey\bin;C:\Program Files (x86)\Java\jre1.8.0_431\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Python312;C:\Python312\Scripts;C:\P;C:\maven-mvnd-1.0.5-windows-amd64\bin;.;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.11+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testAddTask" classname="com.abhinav.service.TodoServiceTest" time="0.312">
+    <system-out><![CDATA[22:41:59.976 [main] INFO com.abhinav.service.TodoService -- Loading tasks from file.
+22:41:59.998 [main] INFO com.abhinav.service.TodoService -- Tasks loaded successfully.
+22:42:00.030 [main] INFO com.abhinav.service.TodoService -- Task added successfully: Learn Maven
+Add task test executed successfully.
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidMarkCompleted" classname="com.abhinav.service.TodoServiceTest" time="0.005">
+    <system-out><![CDATA[22:42:00.060 [main] INFO com.abhinav.service.TodoService -- Loading tasks from file.
+22:42:00.062 [main] INFO com.abhinav.service.TodoService -- Tasks loaded successfully.
+22:42:00.063 [main] WARN com.abhinav.service.TodoService -- Invalid task number entered for completion.
+Invalid mark completed test executed successfully.
+]]></system-out>
+  </testcase>
+  <testcase name="testEmptyTaskView" classname="com.abhinav.service.TodoServiceTest" time="0.039">
+    <system-out><![CDATA[22:42:00.074 [main] INFO com.abhinav.service.TodoService -- Loading tasks from file.
+22:42:00.077 [main] INFO com.abhinav.service.TodoService -- Tasks loaded successfully.
+22:42:00.077 [main] INFO com.abhinav.service.TodoService -- Displaying all tasks.
+1. standup [Completed]
+2. going to bank [Pending]
+3. eating [Completed]
+4. Learn Maven [Pending]
+5. Learn Maven [Pending]
+6. Task 1 [Pending]
+7. Task 2 [Pending]
+8. Temporary Task [Pending]
+9. Complete Maven [Pending]
+10. Learn Maven [Pending]
+11. Task 1 [Pending]
+12. Task 2 [Pending]
+13. Temporary Task [Pending]
+14. Complete Maven [Pending]
+15. Learn Maven [Pending]
+Empty task view test executed successfully.
+]]></system-out>
+  </testcase>
+  <testcase name="testViewTasks" classname="com.abhinav.service.TodoServiceTest" time="0.129">
+    <system-out><![CDATA[22:42:00.128 [main] INFO com.abhinav.service.TodoService -- Loading tasks from file.
+22:42:00.234 [main] INFO com.abhinav.service.TodoService -- Tasks loaded successfully.
+22:42:00.237 [main] INFO com.abhinav.service.TodoService -- Task added successfully: Task 1
+22:42:00.254 [main] INFO com.abhinav.service.TodoService -- Task added successfully: Task 2
+22:42:00.255 [main] INFO com.abhinav.service.TodoService -- Displaying all tasks.
+1. standup [Completed]
+2. going to bank [Pending]
+3. eating [Completed]
+4. Learn Maven [Pending]
+5. Learn Maven [Pending]
+6. Task 1 [Pending]
+7. Task 2 [Pending]
+8. Temporary Task [Pending]
+9. Complete Maven [Pending]
+10. Learn Maven [Pending]
+11. Task 1 [Pending]
+12. Task 2 [Pending]
+13. Temporary Task [Pending]
+14. Complete Maven [Pending]
+15. Learn Maven [Pending]
+16. Task 1 [Pending]
+17. Task 2 [Pending]
+View tasks test executed successfully.
+]]></system-out>
+  </testcase>
+  <testcase name="testRemoveTask" classname="com.abhinav.service.TodoServiceTest" time="0.031">
+    <system-out><![CDATA[22:42:00.257 [main] INFO com.abhinav.service.TodoService -- Loading tasks from file.
+22:42:00.276 [main] INFO com.abhinav.service.TodoService -- Tasks loaded successfully.
+22:42:00.281 [main] INFO com.abhinav.service.TodoService -- Task added successfully: Temporary Task
+22:42:00.283 [main] INFO com.abhinav.service.TodoService -- Task removed successfully: standup
+Remove task test executed successfully.
+]]></system-out>
+  </testcase>
+  <testcase name="testInvalidRemoveTask" classname="com.abhinav.service.TodoServiceTest" time="0.006">
+    <system-out><![CDATA[22:42:00.288 [main] INFO com.abhinav.service.TodoService -- Loading tasks from file.
+22:42:00.291 [main] INFO com.abhinav.service.TodoService -- Tasks loaded successfully.
+22:42:00.292 [main] WARN com.abhinav.service.TodoService -- Invalid task number entered for removal.
+Invalid remove test executed successfully.
+]]></system-out>
+  </testcase>
+  <testcase name="testMarkCompleted" classname="com.abhinav.service.TodoServiceTest" time="0.01">
+    <system-out><![CDATA[22:42:00.293 [main] INFO com.abhinav.service.TodoService -- Loading tasks from file.
+22:42:00.295 [main] INFO com.abhinav.service.TodoService -- Tasks loaded successfully.
+22:42:00.300 [main] INFO com.abhinav.service.TodoService -- Task added successfully: Complete Maven
+22:42:00.302 [main] INFO com.abhinav.service.TodoService -- Task marked completed: going to bank
+22:42:00.302 [main] INFO com.abhinav.service.TodoService -- Displaying all tasks.
+1. going to bank [Completed]
+2. eating [Completed]
+3. Learn Maven [Pending]
+4. Learn Maven [Pending]
+5. Task 1 [Pending]
+6. Task 2 [Pending]
+7. Temporary Task [Pending]
+8. Complete Maven [Pending]
+9. Learn Maven [Pending]
+10. Task 1 [Pending]
+11. Task 2 [Pending]
+12. Temporary Task [Pending]
+13. Complete Maven [Pending]
+14. Learn Maven [Pending]
+15. Task 1 [Pending]
+16. Task 2 [Pending]
+17. Temporary Task [Pending]
+18. Complete Maven [Pending]
+Mark completed test executed successfully.
+]]></system-out>
+  </testcase>
+</testsuite>

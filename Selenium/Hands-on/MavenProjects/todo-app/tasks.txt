@@ -1,0 +1,19 @@
+going to bank,true
+eating,true
+Learn Maven,false
+Learn Maven,false
+Task 1,false
+Task 2,false
+Temporary Task,false
+Complete Maven,false
+Learn Maven,false
+Task 1,false
+Task 2,false
+Temporary Task,false
+Complete Maven,false
+Learn Maven,false
+Task 1,false
+Task 2,false
+Temporary Task,false
+Complete Maven,false
+walking,false

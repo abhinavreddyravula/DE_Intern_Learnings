@@ -1,0 +1,201 @@
+{
+"info": {
+"name": "Todoist API Assignment",
+"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+},
+"auth": {
+"type": "bearer",
+"bearer": [
+{
+"key": "token",
+"value": "{{token}}",
+"type": "string"
+}
+]
+},
+"item": [
+{
+"name": "Projects",
+"item": [
+{
+"name": "Get All Projects",
+"request": {
+"method": "GET",
+"url": "{{baseUrl}}/projects"
+}
+},
+{
+"name": "Create Project",
+"request": {
+"method": "POST",
+"header": [
+{
+"key": "Content-Type",
+"value": "application/json"
+}
+],
+"body": {
+"mode": "raw",
+"raw": "{\r\n  "name": "My First Project"\r\n}"
+},
+"url": "{{baseUrl}}/projects"
+}
+}
+]
+},
+{
+"name": "Tasks",
+"item": [
+{
+"name": "Get All Tasks",
+"request": {
+"method": "GET",
+"url": "{{baseUrl}}/tasks"
+}
+},
+{
+"name": "Create Task",
+"request": {
+"method": "POST",
+"header": [
+{
+"key": "Content-Type",
+"value": "application/json"
+}
+],
+"body": {
+"mode": "raw",
+"raw": "{\r\n  "content": "Learn Postman"\r\n}"
+},
+"url": "{{baseUrl}}/tasks"
+}
+},
+{
+"name": "Get Task By ID",
+"request": {
+"method": "GET",
+"url": "{{baseUrl}}/tasks/{{taskId}}"
+}
+}
+]
+},
+{
+"name": "Sections",
+"item": [
+{
+"name": "Get All Sections",
+"request": {
+"method": "GET",
+"url": "{{baseUrl}}/sections"
+}
+},
+{
+"name": "Get Sections By Project",
+"request": {
+"method": "GET",
+"url": "{{baseUrl}}/sections?project_id={{projectId}}"
+}
+},
+{
+"name": "Create Section",
+"request": {
+"method": "POST",
+"header": [
+{
+"key": "Content-Type",
+"value": "application/json"
+}
+],
+"body": {
+"mode": "raw",
+"raw": "{\r\n  "name": "Postman Section",\r\n  "project_id": "{{projectId}}"\r\n}"
+},
+"url": "{{baseUrl}}/sections"
+}
+}
+]
+},
+{
+"name": "Labels",
+"item": [
+{
+"name": "Get All Labels",
+"request": {
+"method": "GET",
+"url": "{{baseUrl}}/labels"
+}
+},
+{
+"name": "Create Label",
+"request": {
+"method": "POST",
+"header": [
+{
+"key": "Content-Type",
+"value": "application/json"
+}
+],
+"body": {
+"mode": "raw",
+"raw": "{\r\n  "name": "Important"\r\n}"
+},
+"url": "{{baseUrl}}/labels"
+}
+},
+{
+"name": "Update Label",
+"request": {
+"method": "POST",
+"header": [
+{
+"key": "Content-Type",
+"value": "application/json"
+}
+],
+"body": {
+"mode": "raw",
+"raw": "{\r\n  "name": "Updated Label"\r\n}"
+},
+"url": "{{baseUrl}}/labels/{{labelId}}"
+}
+},
+{
+"name": "Delete Label",
+"request": {
+"method": "DELETE",
+"url": "{{baseUrl}}/labels/{{labelId}}"
+}
+}
+]
+},
+{
+"name": "Comments",
+"item": [
+{
+"name": "Get Comments",
+"request": {
+"method": "GET",
+"url": "{{baseUrl}}/comments?task_id={{taskId}}"
+}
+},
+{
+"name": "Create Comment",
+"request": {
+"method": "POST",
+"header": [
+{
+"key": "Content-Type",
+"value": "application/json"
+}
+],
+"body": {
+"mode": "raw",
+"raw": "{\r\n  "task_id": "{{taskId}}",\r\n  "content": "This is a Postman comment"\r\n}"
+},
+"url": "{{baseUrl}}/comments"
+}
+}
+]
+}
+]
+}

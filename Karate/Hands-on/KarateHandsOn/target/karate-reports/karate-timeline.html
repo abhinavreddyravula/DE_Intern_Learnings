@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"features\/ApiChaining[1:6]","start":1781757683251,"end":1781757683533,"title":"features\/ApiChaining[1:6] 10:11:23.251-10:11:23.533 Get Post and Reuse ID"},{"id":2,"group":1,"content":"features\/Assertions[1:6]","start":1781757682378,"end":1781757682499,"title":"features\/Assertions[1:6] 10:11:22.378-10:11:22.499 Validate User API Using Common Assertions"},{"id":3,"group":1,"content":"features\/CallFeatureDemo[1:6]","start":1781757682887,"end":1781757683068,"title":"features\/CallFeatureDemo[1:6] 10:11:22.887-10:11:23.068 Print Returned Values"},{"id":4,"group":1,"content":"features\/CallFeatureDemo[2:11]","start":1781757683077,"end":1781757683084,"title":"features\/CallFeatureDemo[2:11] 10:11:23.077-10:11:23.084 Validate Returned Values"},{"id":5,"group":1,"content":"features\/EnvironmentDemo[1:6]","start":1781757681250,"end":1781757681387,"title":"features\/EnvironmentDemo[1:6] 10:11:21.250-10:11:21.387 Get User using Environment URL"},{"id":6,"group":1,"content":"features\/GetUser[1:6]","start":1781757675947,"end":1781757677467,"title":"features\/GetUser[1:6] 10:11:15.947-10:11:17.467 GET User"},{"id":7,"group":1,"content":"features\/GetUser[2:12]","start":1781757677488,"end":1781757677645,"title":"features\/GetUser[2:12] 10:11:17.488-10:11:17.645 GET Post"},{"id":8,"group":1,"content":"features\/GetUser[3:18]","start":1781757677664,"end":1781757678515,"title":"features\/GetUser[3:18] 10:11:17.664-10:11:18.515 CREATE Post"},{"id":9,"group":1,"content":"features\/GetUser[4:32]","start":1781757678530,"end":1781757679289,"title":"features\/GetUser[4:32] 10:11:18.530-10:11:19.289 UPDATE Post"},{"id":10,"group":1,"content":"features\/GetUser[5:47]","start":1781757679308,"end":1781757680058,"title":"features\/GetUser[5:47] 10:11:19.308-10:11:20.058 DELETE Post"},{"id":11,"group":1,"content":"features\/GetUserData[1:3]","start":1781757682681,"end":1781757682816,"title":"features\/GetUserData[1:3] 10:11:22.681-10:11:22.816"},{"id":12,"group":1,"content":"features\/SchemaValidation[1:6]","start":1781757681551,"end":1781757681695,"title":"features\/SchemaValidation[1:6] 10:11:21.551-10:11:21.695 Validate User Schema"},{"id":13,"group":1,"content":"features\/SchemaValidation[2:24]","start":1781757681707,"end":1781757681836,"title":"features\/SchemaValidation[2:24] 10:11:21.707-10:11:21.836 Validate Data Types"},{"id":14,"group":1,"content":"features\/SchemaValidation[3:34]","start":1781757681847,"end":1781757682008,"title":"features\/SchemaValidation[3:34] 10:11:21.847-10:11:22.008 Validate Fields Are Present"},{"id":15,"group":1,"content":"features\/SchemaValidation[4:44]","start":1781757682023,"end":1781757682146,"title":"features\/SchemaValidation[4:44] 10:11:22.023-10:11:22.146 Validate User Response Using Contains"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1 id="pageTitle">Quiz Master</h1>
+
+        <p class="subtitle">
+            Test your knowledge and improve your skills
+        </p>
+
+        <div class="form-group">
+
+            <label for="name">Full Name</label>
+
+            <input
+                    type="text"
+                    id="name"
+                    name="fullName"
+                    class="input-field"
+                    placeholder="Enter your name">
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="email">Email</label>
+
+            <input
+                    type="email"
+                    id="email"
+                    name="emailAddress"
+                    class="input-field"
+                    placeholder="Enter your email">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Gender</label>
+
+            <div class="radio-group">
+
+                <label>
+                    <input
+                            type="radio"
+                            id="male"
+                            name="gender">
+                    Male
+                </label>
+
+                <label>
+                    <input
+                            type="radio"
+                            id="female"
+                            name="gender">
+                    Female
+                </label>
+
+            </div>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Skills</label>
+
+            <div class="checkbox-group">
+
+                <label>
+                    <input
+                            type="checkbox"
+                            id="java"
+                            name="skill"
+                            value="Java">
+                    Java
+                </label>
+
+                <label>
+                    <input
+                            type="checkbox"
+                            id="selenium"
+                            name="skill"
+                            value="Selenium">
+                    Selenium
+                </label>
+
+                <label>
+                    <input
+                            type="checkbox"
+                            id="react"
+                            name="skill"
+                            value="React">
+                    React
+                </label>
+
+            </div>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="level">
+                Difficulty Level
+            </label>
+
+            <select
+                    id="level"
+                    name="difficulty"
+                    class="dropdown">
+
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+
+            </select>
+
+        </div>
+
+        <button
+                id="startQuizBtn"
+                class="btn-primary">
+
+            Start Quiz
+
+        </button>
+
+        <br><br>
+
+        <a
+                href="#"
+                id="helpLink"
+                class="help-link">
+
+            Need Help?
+
+        </a>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
